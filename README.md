@@ -8,7 +8,7 @@
 
 JOBFLUX is a Flutter application that brings the working method of a sales team to a personal job search. You find the right people, companies and jobs, write to them on a schedule, and follow every application from the first save to the signed offer.
 
-The workflow is inspired by the public product pages of [Apollo.io](https://www.apollo.io/), a sales platform. JOBFLUX applies that idea to a different purpose. Its name, mark, palette, wording and code are original, and the project is not affiliated with Apollo.io.
+The name, mark, palette, wording and code of JOBFLUX are original, and the project is not affiliated with Apollo.io.
 
 > **What is real and what is sample data.** The built-in directory (12 companies, 40 people and 30 jobs) is invented, so every screen can be tried safely. Its email addresses use the reserved `.example` domain. Contacts and applications that you add are your own data. The assistant and the email drafts are made by written rules, not by a language model, and the app never sends a message by itself.
 
